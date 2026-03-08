@@ -1,0 +1,5 @@
+name: DeathSwap
+version: '1.0.0'
+main: me.tiger.deathSwap.DeathSwap
+api-version: '1.21'
+authors: [ 2b2t_names ]
